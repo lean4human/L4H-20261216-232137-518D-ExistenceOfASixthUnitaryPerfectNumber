@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232137-518D-ExistenceOfASixthUnitaryPerfectNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9b57100ad5554d2ac3bacd92908a4c6cb8565170c0608b2c44db7164ea5cd962",
+      "source": {
+        "revision": "4e1de1474b6517177ba842f47f5a030a12bdb39c",
+        "path": "README.md",
+        "sha256": "8d2f566865aa0948ca6e2468a47ef3e2242e8d1b3b2c096eb347de2cb5dba533",
+        "authors": [
+          "N. J. A. Sloane"
+        ],
+        "locator": "OEIS A002827, Comments, N. J. A. Sloane’s comment dated July 27, 2015 on the existence of a sixth term.",
+        "prior_credit": "Sloane documented the question of a sixth term in the OEIS. Wall’s determination of the first five terms supplies the exact threshold."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a positive unitary perfect number $n>146361946186458562560000$? The threshold is the fifth unitary perfect number in increasing order.",
+          "title": "Does a sixth unitary perfect number exist?",
+          "value": "A witness greater than the fifth term would establish the existence of a sixth term. A proof that no witness exists would complete the list of unitary perfect numbers."
+        },
+        "zh": {
+          "statement": "是否存在正酉完全数 $n>146361946186458562560000$？右侧的数是按从小到大排列的第五个酉完全数。",
+          "title": "是否存在第六个酉完全数？",
+          "value": "若能找到一个超过第五项的例子，就能确定第六项存在。若能证明不存在这样的例子，就能确定酉完全数的完整清单。"
+        }
+      }
+    }
+  }
 }
